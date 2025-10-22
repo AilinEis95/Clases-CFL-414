@@ -4,8 +4,9 @@ export default function Inicio(){
     //Los nombres de estos componentenes deben iniciar con mayúscula siguiente el formato UpperCamelCase
     //Para renderizar el HTML dentro de estas funciones, tenemos que escribirlo como argumento del return
     return(
-        <div>
+        <body>
             <h2>Mi primer Título</h2>
-        </div>
+            <p>Ya tenemos creada nuestra primera app en React. Este documento será editado múltiples veces ,es un buen momento para crear el repositorio de Git</p>
+        </body>
     )
 }
